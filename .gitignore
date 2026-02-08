@@ -1,0 +1,76 @@
+# Build artifacts
+build/
+*.o
+*.obj
+*.elf
+*.bin
+*.out
+
+# Executable
+http-server
+*.exe
+
+# Assembly listings
+*.lst
+*.map
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+core
+core.*
+vgcore.*
+
+# NASM output
+*.i
+*.s
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vs/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+*.txt
+
+# Profiling
+gmon.out
+perf.data
+perf.data.old
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.cache
+
+# GDB files
+.gdb_history
+peda-session-*.txt
+
+# Valgrind
+*.memcheck
+vgcore.*
+
+# Core dumps
+*.core
